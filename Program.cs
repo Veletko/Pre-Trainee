@@ -4,7 +4,12 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            InputHandler inputHandler = new InputHandler();
+            Calculator calculator = new Calculator(inputHandler);
+            calculator.Run();
+            int a = 5;
+            int b = int.Parse(Console.ReadLine());
+            Console.WriteLine(a+b);
         }
     }
 }
